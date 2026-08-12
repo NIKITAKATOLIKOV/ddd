@@ -1,0 +1,6 @@
+FROM aiogram/telegram-bot-api:latest
+
+ENV TELEGRAM_LOCAL=1
+ENV TELEGRAM_HTTP_PORT=8081
+
+EXPOSE 8081
